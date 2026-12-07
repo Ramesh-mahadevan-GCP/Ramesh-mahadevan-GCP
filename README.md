@@ -1,16 +1,20 @@
-## Hi there 👋
+# Ramesh Mahadevan
 
-<!--
-**Ramesh-mahadevan-GCP/Ramesh-mahadevan-GCP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Applied AI | Machine Learning | Generative AI | Python
 
-Here are some ideas to get you started:
+Welcome to my technical portfolio!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I explore and build practical applications across Artificial Intelligence, Machine Learning, Generative AI and Data Analytics.
+
+My focus is on understanding how intelligent systems work, experimenting with different technologies, and translating concepts into practical solutions.
+
+### Areas of Interest
+
+- **Artificial Intelligence & Machine Learning** – Predictive modelling, classification, feature engineering and model evaluation.
+- **Generative AI & LLMs** – Prompt engineering, structured extraction, RAG, AI agents and LLM evaluation.
+- **Model Development** – Model experimentation, performance evaluation and optimization.
+- **Python & Data Engineering** – Python programming, data processing, APIs and information retrieval.
+
+---
+
+*Learning, experimenting and building one project at a time.*
