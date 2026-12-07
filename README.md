@@ -18,3 +18,26 @@ My focus is on understanding how intelligent systems work, experimenting with di
 ---
 
 *Learning, experimenting and building one project at a time.*
+
+---
+
+# My Projects
+
+## 1. AI & Machine Learning
+
+### Cloud Lending Fraud Detection – GCP Kaggle Hackathon
+
+**Objective:** Explore AI-driven fraud detection
+in cloud lending using multiple customer data sources.
+
+**What it explores:**
+- Customer application data analysis
+- Document intelligence
+- Call recording analysis
+- Fraud risk detection using Google Cloud
+
+**Technology Stack:** Python | Google Cloud | BigQuery | Document AI
+
+[View Project](https://github.com/Ramesh-mahadevan-GCP/gcp-kaggle-hackathon)
+
+---
