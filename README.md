@@ -25,19 +25,27 @@ My focus is on understanding how intelligent systems work, experimenting with di
 
 ## 1. AI & Machine Learning
 
+<table>
+<tr>
+<td width="100%">
+
 ### Cloud Lending Fraud Detection – GCP Kaggle Hackathon
 
-**Objective:** Explore AI-driven fraud detection
-in cloud lending using multiple customer data sources.
+An AI-driven fraud detection exploration for cloud lending, combining customer application data, document intelligence and call analysis.
 
-**What it explores:**
+**Key Areas**
 - Customer application data analysis
 - Document intelligence
 - Call recording analysis
-- Fraud risk detection using Google Cloud
+- Fraud risk detection
 
-**Technology Stack:** Python | Google Cloud | BigQuery | Document AI
+**Tech Stack:** Python · Google Cloud · BigQuery · Document AI
 
-[View Project](https://github.com/Ramesh-mahadevan-GCP/gcp-kaggle-hackathon)
+[View Repository →](https://github.com/Ramesh-mahadevan-GCP/gcp-kaggle-hackathon)
+
+</td>
+</tr>
+</table>
 
 ---
+
